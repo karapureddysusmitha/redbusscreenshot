@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>redBus - Bus Tickets</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div class="status-left">2:57</div>
+            <div class="status-right">
+                <i class="fas fa-wifi"></i>
+                <i class="fas fa-signal"></i>
+                <i class="fas fa-battery-full"></i>
+                <span>100</span>
+            </div>
+        </div>
+
+        <!-- Top Navigation -->
+        <div class="top-nav">
+            <div class="nav-item active">
+                <div class="nav-icon">
+                    <i class="fas fa-bus"></i>
+                    <span>redBus</span>
+                </div>
+                <span class="nav-label">Bus Tick...</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon">
+                    <i class="fas fa-train"></i>
+                    <span>redRail</span>
+                </div>
+                <span class="nav-label">Train Tic...</span>
+                <div class="offer-tag">₹100 off</div>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon">
+                    <i class="fas fa-bed"></i>
+                    <div class="stars">★★</div>
+                </div>
+                <span class="nav-label">Hotels</span>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon">
+                    <i class="fas fa-subway"></i>
+                    <span>Metro Tic...</span>
+                </div>
+                <span class="nav-label">Metro Tic...</span>
+                <div class="offer-tag">Get 20% off</div>
+            </div>
+        </div>
+
+        <!-- Content Area -->
+        <div class="content-area">
+            <h1 class="main-title">Bus Tickets</h1>
+
+            <!-- Booking Form Card -->
+            <div class="form-card">
+                <div class="form-row">
+                    <div class="input-group">
+                        <i class="fas fa-bus input-icon"></i>
+                        <input type="text" placeholder="From" class="form-input" id="from-input">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="input-group">
+                        <i class="fas fa-bus input-icon"></i>
+                        <input type="text" placeholder="To" class="form-input" id="to-input">
+                        <button class="swap-arrows" onclick="swapLocations()">
+                            <i class="fas fa-arrow-up"></i>
+                            <i class="fas fa-arrow-down"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="input-group">
+                        <i class="fas fa-calendar input-icon"></i>
+                        <input type="date" class="form-input date-input" id="date-input">
+                        <div class="date-buttons">
+                            <button class="date-btn active" onclick="selectDate('today')">Today</button>
+                            <button class="date-btn" onclick="selectDate('tomorrow')">Tomo</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Women Booking Card -->
+            <div class="women-booking-card">
+                <div class="women-booking-left">
+                    <div class="women-photo">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="women-text">
+                        <div>Booking for women</div>
+                        <a href="#" class="know-more">Know more</a>
+                    </div>
+                </div>
+                <div class="toggle-switch">
+                    <input type="checkbox" id="women-toggle">
+                    <label for="women-toggle"></label>
+                </div>
+            </div>
+
+            <!-- Search Button -->
+            <button class="search-btn" onclick="searchBuses()">
+                <i class="fas fa-search"></i>
+                Search buses
+            </button>
+
+            <!-- Promotional Banner -->
+            <div class="promo-banner">
+                <div class="promo-content">
+                    <div class="promo-text">
+                        Get Top-rated buses on redBus
+                    </div>
+                    <div class="promo-graphic">
+                        <div class="phone-graphic">
+                            <div class="phone-screen">
+                                <i class="fas fa-bus phone-bus"></i>
+                            </div>
+                            <div class="rating-bubble">
+                                ★★★★★
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <div class="bottom-nav-item active">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </div>
+            <div class="bottom-nav-item">
+                <i class="fas fa-list-alt"></i>
+                <span>Bookings</span>
+            </div>
+            <div class="bottom-nav-item">
+                <i class="fas fa-question-circle"></i>
+                <span>Help</span>
+            </div>
+            <div class="bottom-nav-item">
+                <i class="fas fa-user"></i>
+                <span>My Account</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
